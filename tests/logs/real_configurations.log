@@ -1,0 +1,6 @@
+words {11: 824615, 12: 2073583, 13: 1049714, 14: 11278}
+arrangement without 0 vertices: subsets 1, missing from the list 0
+arrangement without 1 vertices: subsets 8, missing from the list 0
+arrangement without 2 vertices: subsets 28, missing from the list 0
+arrangement without 3 vertices: subsets 66, missing from the list 0
+feasible steps {11: 234465, 12: 39635, 13: 0} above the hull cap {11: 15789, 12: 55, 13: 0} sign tables tested {11: 277, 12: 86, 13: 0} missing 0

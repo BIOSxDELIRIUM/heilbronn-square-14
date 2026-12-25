@@ -1,0 +1,102 @@
+== hull, cap (tenths), part, parts, level: 4 382 57 4000 7
+original stream accepted, 141630 bytes
+hull cap raised by 1.5: rejected
+root_missing             rejected 8 of 8   REJECTED: the roots do not cover all cases
+branch_missing           rejected 8 of 8   REJECTED: signs of the product
+empty_certificate        rejected 8 of 8   REJECTED: certificate gives no contradiction
+zero_multipliers         rejected 8 of 8   REJECTED: certificate gives no contradiction
+other_identities         rejected 8 of 8   REJECTED: signs of the product
+wrong_sum                rejected 8 of 8   REJECTED: unknown sign
+false_contradiction      rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy          rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden              rejected 0 of 0   
+trailing_data            rejected 8 of 8   REJECTED: trailing data
+truncated                rejected 8 of 8   REJECTED: truncated stream
+split_on_known           rejected 8 of 8   REJECTED: split on a known triple
+other_term               rejected 8 of 8   REJECTED: signs of the product
+TOTAL 96 rejected 96
+== hull, cap (tenths), part, parts, level: 5 382 777 3000 2
+original stream accepted, 55894765 bytes
+hull cap raised by 1.5: rejected
+root_missing             rejected 8 of 8   REJECTED: a node of another part was expected
+branch_missing           rejected 8 of 8   REJECTED: signs of the product
+empty_certificate        rejected 8 of 8   REJECTED: certificate gives no contradiction
+zero_multipliers         rejected 8 of 8   REJECTED: certificate gives no contradiction
+other_identities         rejected 8 of 8   REJECTED: signs of the product
+wrong_sum                rejected 8 of 8   REJECTED: areas do not add up
+false_contradiction      rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy          rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden              rejected 0 of 0   
+trailing_data            rejected 8 of 8   REJECTED: trailing data
+truncated                rejected 8 of 8   REJECTED: truncated stream
+split_on_known           rejected 8 of 8   REJECTED: split on a known triple
+other_term               rejected 8 of 8   REJECTED: signs of the product
+TOTAL 96 rejected 96
+== hull, cap (tenths), part, parts, level: 6 382 3 3000 0
+original stream accepted, 90210909 bytes
+hull cap raised by 1.5: rejected
+root_missing             rejected 8 of 8   REJECTED: a node of another part was expected
+branch_missing           rejected 8 of 8   REJECTED: signs of the product
+empty_certificate        rejected 8 of 8   REJECTED: certificate gives no contradiction
+zero_multipliers         rejected 8 of 8   REJECTED: certificate gives no contradiction
+other_identities         rejected 8 of 8   REJECTED: signs of the product
+wrong_sum                rejected 8 of 8   REJECTED: areas do not add up
+false_contradiction      rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy          rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden              rejected 8 of 8   REJECTED: certificate gives no contradiction
+trailing_data            rejected 8 of 8   REJECTED: trailing data
+truncated                rejected 8 of 8   REJECTED: truncated stream
+split_on_known           rejected 8 of 8   REJECTED: split on a known triple
+other_term               rejected 8 of 8   REJECTED: signs of the product
+TOTAL 104 rejected 104
+== hull, cap (tenths), part, parts, level: 6 382 1470 3000 0
+original stream accepted, 32685649 bytes
+hull cap raised by 1.5: rejected
+root_missing             rejected 8 of 8   REJECTED: a node of another part was expected
+branch_missing           rejected 8 of 8   REJECTED: signs of the product
+empty_certificate        rejected 8 of 8   REJECTED: certificate gives no contradiction
+zero_multipliers         rejected 8 of 8   REJECTED: certificate gives no contradiction
+other_identities         rejected 8 of 8   REJECTED: signs of the product
+wrong_sum                rejected 8 of 8   REJECTED: areas do not add up
+false_contradiction      rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy          rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden              rejected 8 of 8   REJECTED: certificate gives no contradiction
+trailing_data            rejected 8 of 8   REJECTED: trailing data
+truncated                rejected 8 of 8   REJECTED: truncated stream
+split_on_known           rejected 8 of 8   REJECTED: split on a known triple
+other_term               rejected 8 of 8   REJECTED: signs of the product
+TOTAL 104 rejected 104
+== hull, cap (tenths), part, parts, level: 7 382 301 1000 0
+original stream accepted, 14314090 bytes
+hull cap raised by 1.5: rejected
+root_missing             rejected 8 of 8   REJECTED: a node of another part was expected
+branch_missing           rejected 8 of 8   REJECTED: split on a known triple
+empty_certificate        rejected 8 of 8   REJECTED: certificate gives no contradiction
+zero_multipliers         rejected 8 of 8   REJECTED: certificate gives no contradiction
+other_identities         rejected 8 of 8   REJECTED: signs of the product
+wrong_sum                rejected 8 of 8   REJECTED: areas do not add up
+false_contradiction      rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy          rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden              rejected 8 of 8   REJECTED: claimed contradiction is absent
+trailing_data            rejected 8 of 8   REJECTED: trailing data
+truncated                rejected 8 of 8   REJECTED: truncated stream
+split_on_known           rejected 8 of 8   REJECTED: split on a known triple
+other_term               rejected 8 of 8   REJECTED: signs of the product
+TOTAL 104 rejected 104
+== hull, cap (tenths), part, parts, level: 8 382 21 60 0
+original stream accepted, 21131834 bytes
+hull cap raised by 1.5: rejected
+root_missing             rejected 8 of 8   REJECTED: a node of another part was expected
+branch_missing           rejected 8 of 8   REJECTED: signs of the product
+empty_certificate        rejected 8 of 8   REJECTED: certificate gives no contradiction
+zero_multipliers         rejected 8 of 8   REJECTED: certificate gives no contradiction
+other_identities         rejected 8 of 8   REJECTED: signs of the product
+wrong_sum                rejected 8 of 8   REJECTED: areas do not add up
+false_contradiction      rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy          rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden              rejected 8 of 8   REJECTED: claimed contradiction is absent
+trailing_data            rejected 8 of 8   REJECTED: trailing data
+truncated                rejected 8 of 8   REJECTED: truncated stream
+split_on_known           rejected 8 of 8   REJECTED: split on a known triple
+other_term               rejected 8 of 8   REJECTED: signs of the product
+TOTAL 104 rejected 104

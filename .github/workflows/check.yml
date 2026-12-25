@@ -1,0 +1,21 @@
+name: check
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  short:                                     # everything except the long searches (about 110 core-hours, see replay.sh); of section 4 the tables with six hull vertices
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - run: shasum -a 256 -c SHA256SUMS
+      - run: bash build.sh
+      - run: bash check/constants.sh
+      - run: cd check && python3 caps.py
+      - run: mkdir -p work && python3 last/local_square.py work/arrangement14.json && cmp work/arrangement14.json data/arrangement14.json
+      - run: gzip -dc data/list14.txt.gz | awk '$1 == 6' > work/list6 && test "$(wc -l < work/list6)" = 5
+      - run: |                               # the arrangement has eight hull vertices, so it does not appear here; compare the row h = 6 of NOTE.md
+          python3 -u check/run_placements.py work/list6 data/arrangement14.json 128 work/placements6 --jobs 4 | tee out.txt
+          grep -q "h=6 words 5 placements 780 nodes 16162: triple 6435 product 179 combination 1575 window 0 empty 282" out.txt

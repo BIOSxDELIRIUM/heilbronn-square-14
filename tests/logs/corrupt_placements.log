@@ -1,0 +1,80 @@
+== placements, hull 7
+original accepted, 20828957 bytes: placements h=7 threshold 53445016387 words 1 placements 315 nodes 3849 triple 1583 product 46 combination 330 window 0 empty 123 depth 19 records 3323352
+records {'W': 1, 'p': 315, 'P': 69977, 'r': 1393416, 'D': 8369, 'T': 1842666, 'X': 1583, 'Y': 46, 'E': 123, 'v': 1792, 'S': 1767, 'V': 3406, 'K': 330, 'Z': 1}
+threshold lower by 1 % (more has to be proved): rejected
+word with one other sign: rejected
+placement_missing            rejected 8 of 8   {'der of the contacts': 8}
+triple_cuts_more             rejected 8 of 8   {'iple does not cut': 8}
+combination_cuts_more        rejected 8 of 8   {'und of the combination': 8}
+product_cuts_more            rejected 8 of 8   {'und of the product': 8}
+empty_combination            rejected 8 of 8   {'mbination does not exclude': 8}
+main_multiplier_removed      rejected 8 of 8   {'mbination does not exclude': 8}
+triple_reversed              rejected 8 of 8   {'iple not positive': 8}
+empty_too_early              rejected 8 of 8   {'gion not empty': 8}
+false_triple                 rejected 8 of 8   {'iple does not exclude': 8}
+false_window                 rejected 8 of 8   {' such window': 8}
+order_reversed               rejected 8 of 8   {' such order': 8}
+second_half_missing          rejected 8 of 8   {'iple does not cut': 8}
+truncated                    rejected 8 of 8   {'uncated stream': 8}
+trailing_data                rejected 8 of 8   {'ailing data': 8}
+TOTAL 112 rejected 112 accepted {}
+== placements, hull 9
+original accepted, 23365169 bytes: placements h=9 threshold 53445016387 words 1 placements 945 nodes 4615 triple 2305 product 72 combination 68 window 0 empty 335 depth 19 records 3814135
+records {'W': 1, 'p': 945, 'P': 176230, 'r': 1590696, 'D': 33835, 'T': 2006514, 'X': 2305, 'v': 1835, 'S': 1835, 'E': 335, 'K': 68, 'Y': 72, 'V': 745, 'Z': 1}
+threshold lower by 1 % (more has to be proved): rejected
+word with one other sign: rejected
+placement_missing            rejected 8 of 8   {'der of the contacts': 8}
+triple_cuts_more             rejected 8 of 8   {'iple does not cut': 8}
+combination_cuts_more        rejected 8 of 8   {'und of the combination': 8}
+product_cuts_more            rejected 8 of 8   {'und of the product': 8}
+empty_combination            rejected 8 of 8   {'mbination does not exclude': 8}
+main_multiplier_removed      rejected 8 of 8   {'mbination does not exclude': 8}
+triple_reversed              rejected 8 of 8   {'iple not positive': 8}
+empty_too_early              rejected 8 of 8   {'gion not empty': 8}
+false_triple                 rejected 8 of 8   {'iple does not exclude': 8}
+false_window                 rejected 8 of 8   {' such window': 8}
+order_reversed               rejected 8 of 8   {' such order': 8}
+second_half_missing          rejected 8 of 8   {'iple does not cut': 7, 'known record': 1}
+truncated                    rejected 8 of 8   {'uncated stream': 8}
+trailing_data                rejected 8 of 8   {'ailing data': 8}
+TOTAL 112 rejected 112 accepted {}
+== placements, hull 11
+original accepted, 65144446 bytes: placements h=11 threshold 53445016387 words 1 placements 2211 nodes 11499 triple 5859 product 172 combination 85 window 0 empty 739 depth 20 records 10825543
+records {'W': 1, 'p': 2211, 'P': 551462, 'r': 4619201, 'D': 150844, 'T': 5487973, 'X': 5859, 'v': 4647, 'S': 4644, 'Y': 172, 'E': 739, 'V': 656, 'K': 85, 'Z': 1}
+threshold lower by 1 % (more has to be proved): rejected
+word with one other sign: rejected
+placement_missing            rejected 8 of 8   {'der of the contacts': 8}
+triple_cuts_more             rejected 8 of 8   {'iple does not cut': 8}
+combination_cuts_more        rejected 8 of 8   {'und of the combination': 8}
+product_cuts_more            rejected 8 of 8   {'und of the product': 8}
+empty_combination            rejected 8 of 8   {'mbination does not exclude': 8}
+main_multiplier_removed      rejected 8 of 8   {'mbination does not exclude': 8}
+triple_reversed              rejected 8 of 8   {'iple not positive': 8}
+empty_too_early              rejected 8 of 8   {'gion not empty': 8}
+false_triple                 rejected 8 of 8   {'iple does not exclude': 8}
+false_window                 rejected 8 of 8   {' such window': 8}
+order_reversed               rejected 8 of 8   {' such order': 8}
+second_half_missing          rejected 8 of 8   {'iple does not cut': 3, 'known record': 2}
+truncated                    rejected 8 of 8   {'uncated stream': 8}
+trailing_data                rejected 8 of 8   {'ailing data': 8}
+TOTAL 112 rejected 112 accepted {}
+== placements, the word of the arrangement
+original accepted, 751151235 bytes: placements h=8 threshold 53445016387 words 1 placements 568 nodes 188100 triple 58636 product 376 combination 29758 window 222 empty 5342 depth 54 records 105624879
+records {'W': 1, 'p': 568, 'P': 1311901, 'r': 43604747, 'D': 529392, 'T': 59294292, 'X': 58636, 'Y': 376, 'v': 98096, 'S': 93766, 'E': 5342, 'V': 603693, 'K': 29758, 'N': 222, 'Z': 1}
+threshold lower by 1 % (more has to be proved): rejected
+word with one other sign: rejected
+placement_missing            rejected 8 of 8   {'der of the contacts': 8}
+triple_cuts_more             rejected 8 of 8   {'iple does not cut': 8}
+combination_cuts_more        rejected 8 of 8   {'und of the combination': 8}
+product_cuts_more            rejected 8 of 8   {'und of the product': 8}
+empty_combination            rejected 8 of 8   {'mbination does not exclude': 8}
+main_multiplier_removed      rejected 8 of 8   {'mbination does not exclude': 8}
+triple_reversed              rejected 8 of 8   {'iple not positive': 8}
+empty_too_early              rejected 8 of 8   {'gion not empty': 8}
+false_triple                 rejected 8 of 8   {'iple does not exclude': 8}
+false_window                 rejected 8 of 8   {'t inside the window': 8}
+order_reversed               rejected 8 of 8   {' such order': 8}
+second_half_missing          rejected 8 of 8   {'iple does not cut': 7, 'und of the product': 1}
+truncated                    rejected 8 of 8   {'uncated stream': 8}
+trailing_data                rejected 8 of 8   {'ailing data': 8}
+TOTAL 112 rejected 112 accepted {}

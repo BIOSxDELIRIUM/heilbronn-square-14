@@ -1,0 +1,78 @@
+== words of 12 points, hull 8
+original accepted: words 400 left 63 words 12 8 words 400 conf 0 occ 0 cert 337 open 63 upd 462310
+empty_certificate            rejected 8 of 8   REJECTED: certificate gives no contradiction
+certificate_of_another_word  rejected 8 of 8   REJECTED: signs of the product
+false_contradiction          rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy              rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden                  rejected 8 of 8   REJECTED: certificate gives no contradiction
+word_skipped                 rejected 8 of 8   REJECTED: signs of the product
+trailing_data                rejected 8 of 8   REJECTED: trailing data
+truncated                    rejected 8 of 8   REJECTED: truncated stream
+zero_multipliers             rejected 8 of 8   REJECTED: certificate gives no contradiction
+word with one other sign: {'rejected': 11, 'word contradictory by itself': 13}
+TOTAL 72 rejected 72
+== words of 12 points, hull 10
+original accepted: words 400 left 120 words 12 10 words 400 conf 0 occ 0 cert 280 open 120 upd 425480
+empty_certificate            rejected 8 of 8   REJECTED: certificate gives no contradiction
+certificate_of_another_word  rejected 8 of 8   REJECTED: signs of the product
+false_contradiction          rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy              rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden                  rejected 8 of 8   REJECTED: certificate gives no contradiction
+word_skipped                 rejected 8 of 8   REJECTED: signs of the product
+trailing_data                rejected 8 of 8   REJECTED: trailing data
+truncated                    rejected 8 of 8   REJECTED: truncated stream
+zero_multipliers             rejected 8 of 8   REJECTED: certificate gives no contradiction
+word with one other sign: {'rejected': 13, 'word contradictory by itself': 11}
+TOTAL 72 rejected 72
+== words of 13 points, hull 9
+original accepted: words 400 left 11 words 13 9 words 400 conf 0 occ 0 cert 389 open 11 upd 735442
+empty_certificate            rejected 8 of 8   REJECTED: certificate gives no contradiction
+certificate_of_another_word  rejected 8 of 8   REJECTED: signs of the product
+false_contradiction          rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy              rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden                  rejected 8 of 8   REJECTED: certificate gives no contradiction
+word_skipped                 rejected 8 of 8   REJECTED: signs of the product
+trailing_data                rejected 8 of 8   REJECTED: trailing data
+truncated                    rejected 8 of 8   REJECTED: truncated stream
+zero_multipliers             rejected 8 of 8   REJECTED: certificate gives no contradiction
+word with one other sign: {'word contradictory by itself': 19, 'rejected': 5}
+TOTAL 72 rejected 72
+== words of 13 points, hull 11
+original accepted: words 400 left 18 words 13 11 words 400 conf 0 occ 0 cert 382 open 18 upd 818559
+empty_certificate            rejected 8 of 8   REJECTED: certificate gives no contradiction
+certificate_of_another_word  rejected 8 of 8   REJECTED: signs of the product
+false_contradiction          rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy              rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden                  rejected 8 of 8   REJECTED: certificate gives no contradiction
+word_skipped                 rejected 8 of 8   REJECTED: signs of the product
+trailing_data                rejected 8 of 8   REJECTED: trailing data
+truncated                    rejected 8 of 8   REJECTED: truncated stream
+zero_multipliers             rejected 8 of 8   REJECTED: certificate gives no contradiction
+word with one other sign: {'word contradictory by itself': 18, 'rejected': 6}
+TOTAL 72 rejected 72
+== words of 14 points, hull 8
+original accepted: words 400 left 6 words 14 8 words 400 conf 0 occ 0 cert 394 open 6 upd 654535
+empty_certificate            rejected 8 of 8   REJECTED: certificate gives no contradiction
+certificate_of_another_word  rejected 8 of 8   REJECTED: signs of the product
+false_contradiction          rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy              rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden                  rejected 8 of 8   REJECTED: certificate gives no contradiction
+word_skipped                 rejected 8 of 8   REJECTED: signs of the product
+trailing_data                rejected 8 of 8   REJECTED: trailing data
+truncated                    rejected 8 of 8   REJECTED: truncated stream
+zero_multipliers             rejected 8 of 8   REJECTED: certificate gives no contradiction
+word with one other sign: {'word contradictory by itself': 13, 'rejected': 11}
+TOTAL 72 rejected 72
+== words of 14 points, hull 10
+original accepted: words 400 left 1 words 14 10 words 400 conf 0 occ 0 cert 399 open 1 upd 883230
+empty_certificate            rejected 8 of 8   REJECTED: certificate gives no contradiction
+certificate_of_another_word  rejected 8 of 8   REJECTED: signs of the product
+false_contradiction          rejected 8 of 8   REJECTED: claimed contradiction is absent
+false_occupancy              rejected 8 of 8   REJECTED: occupancy does not exclude
+word_hidden                  rejected 8 of 8   REJECTED: certificate gives no contradiction
+word_skipped                 rejected 8 of 8   REJECTED: signs of the product
+trailing_data                rejected 8 of 8   REJECTED: trailing data
+truncated                    rejected 8 of 8   REJECTED: truncated stream
+zero_multipliers             rejected 8 of 8   REJECTED: certificate gives no contradiction
+word with one other sign: {'word contradictory by itself': 14, 'rejected': 10}
+TOTAL 72 rejected 72
